@@ -1,4 +1,9 @@
 ## Hi there 👋
+<p align="center">
+  <img src="https://github.com/Scorpionajasmine/Penugasan-3_Metkom/blob/main/kucingku%20yang%20lucu.jpg?raw=true" 
+       alt="Kucingku yang lucu" 
+       width="800"/>
+</p>
 
 <!--
 **Scorpionajasmine/Scorpionajasmine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
